@@ -125,6 +125,9 @@
           {{- more_authors_hide -}}
         </span>
       {% endif %}
+      {% if entry.contributor %}
+        (<em>{{ entry.contributor }}</em>, {{ entry.contributor_role }})
+      {% endif %}
     </div>
 
     <!-- Journal/Book title and date -->
